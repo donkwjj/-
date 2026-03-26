@@ -1,0 +1,18 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.3)
+
+2026-03-26T15:13:18.698+08:00  INFO 25224 --- [product-info-system] [           main] com.example.device.DeviceApplication     : Starting DeviceApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 25224 (D:\产品信息管理系统\device\target\device-0.0.1-SNAPSHOT.jar started by admin in D:\产品信息管理系统\device)
+2026-03-26T15:13:18.701+08:00  INFO 25224 --- [product-info-system] [           main] com.example.device.DeviceApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-03-26T15:13:19.780+08:00  INFO 25224 --- [product-info-system] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-03-26T15:13:19.795+08:00  INFO 25224 --- [product-info-system] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-26T15:13:19.796+08:00  INFO 25224 --- [product-info-system] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2026-03-26T15:13:19.830+08:00  INFO 25224 --- [product-info-system] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-26T15:13:19.832+08:00  INFO 25224 --- [product-info-system] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1073 ms
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.

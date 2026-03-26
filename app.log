@@ -1,0 +1,41 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.3)
+
+2026-03-26T12:03:13.289+08:00  INFO 21788 --- [product-info-system] [           main] com.example.device.DeviceApplication     : Starting DeviceApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 21788 (D:\产品信息管理系统\device\target\device-0.0.1-SNAPSHOT.jar started by admin in D:\产品信息管理系统\device)
+2026-03-26T12:03:13.294+08:00  INFO 21788 --- [product-info-system] [           main] com.example.device.DeviceApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-03-26T12:03:14.578+08:00  INFO 21788 --- [product-info-system] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-03-26T12:03:14.597+08:00  INFO 21788 --- [product-info-system] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-26T12:03:14.598+08:00  INFO 21788 --- [product-info-system] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2026-03-26T12:03:14.635+08:00  INFO 21788 --- [product-info-system] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-26T12:03:14.643+08:00  INFO 21788 --- [product-info-system] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1279 ms
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+2026-03-26T12:03:15.621+08:00  INFO 21788 --- [product-info-system] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-03-26T12:03:15.649+08:00  INFO 21788 --- [product-info-system] [           main] com.example.device.DeviceApplication     : Started DeviceApplication in 2.837 seconds (process running for 3.406)
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4837f97e] was not registered for synchronization because synchronization is not active
+2026-03-26T12:03:15.687+08:00  INFO 21788 --- [product-info-system] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-26T12:03:16.069+08:00  INFO 21788 --- [product-info-system] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@ce561cc
+2026-03-26T12:03:16.071+08:00  INFO 21788 --- [product-info-system] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+JDBC Connection [HikariProxyConnection@1186361374 wrapping com.mysql.cj.jdbc.ConnectionImpl@ce561cc] will not be managed by Spring
+==>  Preparing: select id, username, password_hash, real_name, role_code, email, phone, status, login_fail_count, last_login_time, last_login_ip, created_by, created_at, updated_by, updated_at, remark, deleted from sys_user where username = ? and deleted = 0 limit 1
+==> Parameters: admin(String)
+<==    Columns: id, username, password_hash, real_name, role_code, email, phone, status, login_fail_count, last_login_time, last_login_ip, created_by, created_at, updated_by, updated_at, remark, deleted
+<==        Row: 1, admin, $2a$10$TwrQXNyGRZ3EAdMOXyhPtunKZ2VlD7Xvm.NdsJKOK84B7u4oQkX2G, System Admin, ADMIN, null, null, 1, 0, null, null, null, 2026-03-26 11:56:30, null, 2026-03-26 11:56:30, ϵͳ��ʼ���˺�, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4837f97e]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@38d525aa] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@261849385 wrapping com.mysql.cj.jdbc.ConnectionImpl@ce561cc] will not be managed by Spring
+==>  Preparing: select id, username, password_hash, real_name, role_code, email, phone, status, login_fail_count, last_login_time, last_login_ip, created_by, created_at, updated_by, updated_at, remark, deleted from sys_user where username = ? and deleted = 0 limit 1
+==> Parameters: engineer(String)
+<==    Columns: id, username, password_hash, real_name, role_code, email, phone, status, login_fail_count, last_login_time, last_login_ip, created_by, created_at, updated_by, updated_at, remark, deleted
+<==        Row: 2, engineer, $2a$10$vqJTqluX9MEheBncoI1xBOBkX8Ym3ieJHcYQTyYQfmEuqnft1sCXK, R&D Engineer, RD, null, null, 1, 0, null, null, null, 2026-03-26 11:56:30, null, 2026-03-26 11:56:30, ϵͳ��ʼ���˺�, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@38d525aa]

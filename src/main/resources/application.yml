@@ -1,0 +1,43 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: product-info-system
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 100MB
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/product_info_system?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: 123456
+  jackson:
+    default-property-inclusion: non_null
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+mybatis:
+  type-aliases-package: com.example.device.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    call-setters-on-nulls: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+app:
+  auth:
+    jwt:
+      secret: ProductInfoSystemJwtSecretKeyForHs256Local2026
+      expire-minutes: 720
+      issuer: product-info-system
+  storage:
+    root-dir: ./storage
+  bootstrap:
+    enabled: true
+    admin-username: admin
+    admin-password: Admin@123456
+    admin-real-name: System Admin
+    rd-username: engineer
+    rd-password: Rd@123456
+    rd-real-name: R&D Engineer
